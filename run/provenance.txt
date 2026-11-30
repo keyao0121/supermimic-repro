@@ -1,0 +1,16 @@
+Mon Nov 30 10:24:53 UTC 2026
+5fb92297ab4fe3d86629d9f0c635334791bb0d5f
+379c55e88b1dec73f93943e524a879b2ebbf45c5
+9006a339a6dc1ba5a57e1a3287409456ab88ca399b6c563206c25c52d5215907  /home/ubuntu/data0/xky/supermimic-repro/initial-20261130/motions-from-mac/run1_subject5.npz
+8c17e9ace7df2ef706320fc78ea30f3932806c6db3b7508cdd9fd6bf2716de0c  /home/ubuntu/data0/xky/supermimic-repro/initial-20261130/motions-from-mac/walk1_subject5.npz
+index, uuid, name, memory.free [MiB], memory.total [MiB], utilization.gpu [%], driver_version
+7, GPU-52d3fc27-5a97-c853-38e2-0d63d93e3949, NVIDIA RTX A6000, 38996 MiB, 49140 MiB, 64 %, 550.142
+2.14.1+cu126 12.6 4.0.1 1.18.0
+Warp 1.18.0 initialized:
+   CUDA Toolkit 12.9, Driver 12.4
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA RTX A6000" (48 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/ubuntu/data0/xky/supermimic-repro/initial-20261130/runtime/warp-cache/1.18.0
+NVIDIA RTX A6000 1

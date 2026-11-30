@@ -1,0 +1,22 @@
+[
+  {
+    "clip": "run1_subject5",
+    "frames": 11891,
+    "steps": 45,
+    "terms": [
+      "anchor_pos"
+    ],
+    "complete": false,
+    "joint_rmse_rad": 0.4885751031605015
+  },
+  {
+    "clip": "walk1_subject5",
+    "frames": 13066,
+    "steps": 45,
+    "terms": [
+      "anchor_pos"
+    ],
+    "complete": false,
+    "joint_rmse_rad": 0.48243568596266373
+  }
+]
