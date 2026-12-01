@@ -1,0 +1,26 @@
+[
+  {
+    "checkpoint": "0009350",
+    "clip": "run1_subject5",
+    "frames": 11891,
+    "steps": 11890,
+    "terms": [
+      "motion_end"
+    ],
+    "last_reference": 11890,
+    "complete": true,
+    "joint_rmse_rad": 0.16843439532861035
+  },
+  {
+    "checkpoint": "0009350",
+    "clip": "walk1_subject5",
+    "frames": 13066,
+    "steps": 13065,
+    "terms": [
+      "motion_end"
+    ],
+    "last_reference": 13065,
+    "complete": true,
+    "joint_rmse_rad": 0.13814499033101457
+  }
+]

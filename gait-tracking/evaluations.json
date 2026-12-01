@@ -1,0 +1,225 @@
+{
+  "video_sources": [
+    {
+      "checkpoint": "0004500",
+      "clip": "run1_subject5",
+      "frames": 11891,
+      "steps": 11890,
+      "terms": [
+        "motion_end"
+      ],
+      "last_reference": 11890,
+      "complete": true,
+      "joint_rmse_rad": 0.20711619120414576
+    },
+    {
+      "checkpoint": "0007500",
+      "clip": "walk1_subject5",
+      "frames": 13066,
+      "steps": 13065,
+      "terms": [
+        "motion_end"
+      ],
+      "last_reference": 13065,
+      "complete": true,
+      "joint_rmse_rad": 0.14964616600708844
+    }
+  ],
+  "evaluations": [
+    {
+      "checkpoint": "0001500",
+      "clip": "run1_subject5",
+      "frames": 11891,
+      "steps": 331,
+      "terms": [
+        "anchor_pos",
+        "anchor_ori"
+      ],
+      "last_reference": 331,
+      "complete": false,
+      "joint_rmse_rad": 0.4195717292180304
+    },
+    {
+      "checkpoint": "0001500",
+      "clip": "walk1_subject5",
+      "frames": 13066,
+      "steps": 519,
+      "terms": [
+        "anchor_pos"
+      ],
+      "last_reference": 519,
+      "complete": false,
+      "joint_rmse_rad": 0.3483910544932603
+    },
+    {
+      "checkpoint": "0003000",
+      "clip": "run1_subject5",
+      "frames": 11891,
+      "steps": 631,
+      "terms": [
+        "anchor_pos"
+      ],
+      "last_reference": 631,
+      "complete": false,
+      "joint_rmse_rad": 0.3465483326303432
+    },
+    {
+      "checkpoint": "0003000",
+      "clip": "walk1_subject5",
+      "frames": 13066,
+      "steps": 5440,
+      "terms": [
+        "anchor_pos"
+      ],
+      "last_reference": 5440,
+      "complete": false,
+      "joint_rmse_rad": 0.2254680788347821
+    },
+    {
+      "checkpoint": "0004500",
+      "clip": "run1_subject5",
+      "frames": 11891,
+      "steps": 11890,
+      "terms": [
+        "motion_end"
+      ],
+      "last_reference": 11890,
+      "complete": true,
+      "joint_rmse_rad": 0.20711619120414576
+    },
+    {
+      "checkpoint": "0004500",
+      "clip": "walk1_subject5",
+      "frames": 13066,
+      "steps": 8321,
+      "terms": [
+        "anchor_pos"
+      ],
+      "last_reference": 8321,
+      "complete": false,
+      "joint_rmse_rad": 0.20480951101789913
+    },
+    {
+      "checkpoint": "0006000",
+      "clip": "run1_subject5",
+      "frames": 11891,
+      "steps": 5120,
+      "terms": [
+        "anchor_pos"
+      ],
+      "last_reference": 5120,
+      "complete": false,
+      "joint_rmse_rad": 0.16974920909569216
+    },
+    {
+      "checkpoint": "0006000",
+      "clip": "walk1_subject5",
+      "frames": 13066,
+      "steps": 4467,
+      "terms": [
+        "anchor_pos"
+      ],
+      "last_reference": 4467,
+      "complete": false,
+      "joint_rmse_rad": 0.19077471972141913
+    },
+    {
+      "checkpoint": "0007500",
+      "clip": "run1_subject5",
+      "frames": 11891,
+      "steps": 8494,
+      "terms": [
+        "anchor_pos"
+      ],
+      "last_reference": 8494,
+      "complete": false,
+      "joint_rmse_rad": 0.18634343982475446
+    },
+    {
+      "checkpoint": "0007500",
+      "clip": "walk1_subject5",
+      "frames": 13066,
+      "steps": 13065,
+      "terms": [
+        "motion_end"
+      ],
+      "last_reference": 13065,
+      "complete": true,
+      "joint_rmse_rad": 0.14964616600708844
+    },
+    {
+      "checkpoint": "0009000",
+      "clip": "run1_subject5",
+      "frames": 11891,
+      "steps": 11890,
+      "terms": [
+        "motion_end"
+      ],
+      "last_reference": 11890,
+      "complete": true,
+      "joint_rmse_rad": 0.18044223688725253
+    },
+    {
+      "checkpoint": "0009000",
+      "clip": "walk1_subject5",
+      "frames": 13066,
+      "steps": 8316,
+      "terms": [
+        "anchor_pos"
+      ],
+      "last_reference": 8316,
+      "complete": false,
+      "joint_rmse_rad": 0.15461993289918569
+    },
+    {
+      "checkpoint": "0009350",
+      "clip": "run1_subject5",
+      "frames": 11891,
+      "steps": 11890,
+      "terms": [
+        "motion_end"
+      ],
+      "last_reference": 11890,
+      "complete": true,
+      "joint_rmse_rad": 0.16843439532861035
+    },
+    {
+      "checkpoint": "0009350",
+      "clip": "walk1_subject5",
+      "frames": 13066,
+      "steps": 13065,
+      "terms": [
+        "motion_end"
+      ],
+      "last_reference": 13065,
+      "complete": true,
+      "joint_rmse_rad": 0.13814499033101457
+    }
+  ],
+  "selected": {
+    "run1_subject5": {
+      "checkpoint": "0009350",
+      "clip": "run1_subject5",
+      "frames": 11891,
+      "steps": 11890,
+      "terms": [
+        "motion_end"
+      ],
+      "last_reference": 11890,
+      "complete": true,
+      "joint_rmse_rad": 0.16843439532861035
+    },
+    "walk1_subject5": {
+      "checkpoint": "0009350",
+      "clip": "walk1_subject5",
+      "frames": 13066,
+      "steps": 13065,
+      "terms": [
+        "motion_end"
+      ],
+      "last_reference": 13065,
+      "complete": true,
+      "joint_rmse_rad": 0.13814499033101457
+    }
+  }
+}
